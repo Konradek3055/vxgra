@@ -1,10 +1,12 @@
 {
-  "_info": "Lista serwerów gry VirtualExchange. Aplikacja czyta ten plik i sama łączy się z pierwszym działającym serwerem. Po zmianie adresu serwera wystarczy poprawić url tutaj – nowe APK nie jest potrzebne. Adres musi zaczynać się od https://.",
+  "_info": "Lista serwerów gry VirtualExchange. Aplikacja czyta ten plik i sama łączy się z pierwszym działającym serwerem. status: on / off / maintenance, note: notka przy serwerze, notice: ogłoszenie dla wszystkich graczy. Adres musi zaczynać się od https://.",
   "format": 1,
   "servers": [
     {
       "name": "Serwer główny",
-      "url": "https://gra.vxgra.dpdns.org/"
+      "url": "https://gra.vxgra.dpdns.org/",
+      "status": "on"
     }
-  ]
+  ],
+  "notice": "Serwer nie działa jeszcze 24/7 – gdy jest wyłączony, graj offline."
 }
