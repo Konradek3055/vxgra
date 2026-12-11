@@ -17,6 +17,6 @@ Lista serwerów jest w pliku [`servers.json`](servers.json); gdy serwer zmieni a
 
 To repozytorium zawiera tylko pliki do pobrania i listę serwerów. Kod gry jest prywatny.
 
-Aktualny status serwerów: Wyłączony
+Aktualny status serwerów: Włączony
 
 Dodatkowa notka: Serwery aktualnie nie są postawione 24/7 więc nie zawsze będą włączone, aktualny ich status będzie pokazany w następnej aktualizacji w aplikacji i powyżej
