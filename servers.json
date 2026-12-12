@@ -5,8 +5,8 @@
                     {
                         "name":  "Serwer główny",
                         "url":  "https://gra.vxgra.dpdns.org/",
-                        "status":  "off",
-                        "note":  ""
+                        "note":  "",
+                        "status":  "on"
                     }
                 ],
     "notice":  "Serwer nie działa jeszcze 24/7 – gdy jest wyłączony, graj offline."
